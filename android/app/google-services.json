@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "88246011366",
+    "project_id": "nutrigenie-74779",
+    "storage_bucket": "nutrigenie-74779.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:88246011366:android:a697814377669085f0c227",
+        "android_client_info": {
+          "package_name": "com.rudra.nutrigenie"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "88246011366-vvt28qsjsn53fl7etnhbogdce98e3s7n.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.rudra.nutrigenie",
+            "certificate_hash": "9d4132ccbe57123225bbe948cb8c32efa6a4ea22"
+          }
+        },
+        {
+          "client_id": "88246011366-779e6ds3doq166pb86ds180ocm55bvgd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA6EWmf6UERsEWEsZd_cxUxWGE5MvQBSB8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "88246011366-779e6ds3doq166pb86ds180ocm55bvgd.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "88246011366-tmnibcpkrih4r4agam6k4vqif1fhelms.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.rudra.nutrigenie"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
